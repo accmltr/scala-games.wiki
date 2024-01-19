@@ -12,7 +12,7 @@ The entire engine is meant to be minimal, and provide a clean and concise soluti
 
 It is, however, also designed to be extendable. Allowing for feature rich libraries to be built along side it, in order to improve its functionality and performance.
 
-## Rendering
+### Rendering
 
 The `render` package does window creation, contains the system for rendering frames and drawing polygons, sprites and basic shapes. This is where the frame-rate is determined.
 
