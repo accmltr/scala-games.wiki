@@ -9,6 +9,7 @@ Creating custom shaders is very simple if you're familiar with writing shaders i
 
 ### Using a built-in uniform
 ### Uploading your own uniform
+> You do not need use the uniforms you upload to your shader. Not using them will not result in errors. However, try to keep in mind that uploading many uniforms may have an impact on the performance of your shader.
 ### Creating your first fragment shader
 ### Changing color based on position
 
