@@ -1,6 +1,6 @@
 ## Layers
 
-Objects are rendered in order of their layer from lowest to highest value. Objects within the same layer are then drawn based on their position in entity hierarchy of your world - parents being drawn before their children. This means that layers are usually not necessary in most situations, since the entity hierarchy already determines render order in a natural way!
+Objects are rendered in order of their layer from lowest to highest value. Objects within the same layer are then drawn based on their position in entity hierarchy of your world - parents being drawn before their children. This means that layers are usually not necessary in most situations, since the entity hierarchy already determines render order in a natural way.
 
 > Note: The built-in UI elements provided by the engine have a default layer value of `100.0`.
 
