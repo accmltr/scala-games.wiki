@@ -22,7 +22,7 @@ It also provides the option to plug in custom shaders and render managers, which
 
 The `input` package listens to input events given by the operating system to the window manager and provides a mechanism to listen in on these events or check the current state of different inputs.
 
-### Physics
+## Physics
 
 The `physics` package, collision detection and rigid-body simulation is done. The physics simulation runs at a fixed frame-rate, in order to be consistent even when the processing power of the system it runs on fluctuates, or if it runs on various systems of varying power.
 
