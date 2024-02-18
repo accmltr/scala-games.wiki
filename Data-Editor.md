@@ -1,0 +1,1 @@
+This is a class of type `Ui` that is built for the Scala-Games Editor. Its purpose is to provide various modes of object properties editing, e.g. table mode, single object mode, etc.
