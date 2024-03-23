@@ -1,4 +1,5 @@
 - render:  polygons
 - ui: buttons, text, text input
-- world, entity life-cycle
-- physics with dyn4j
+- core: world, entity life-cycle
+- physics: use dyn4j
+- (maybe) audio: global and positional sound
