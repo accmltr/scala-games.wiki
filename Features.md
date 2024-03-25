@@ -3,3 +3,4 @@
 - core: world, entity life-cycle
 - physics: use dyn4j
 - (maybe) audio: global and positional sound
+- editor: place entities, edit entity fields, polygon editor, save as code / factory methods
